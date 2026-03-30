@@ -1,0 +1,44 @@
+:root {
+    --header-bg: #212529;
+    --header-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.header-navbar {
+    background-color: var(--header-bg);
+    margin-bottom: clamp(1rem, 3vw, 1.5rem);
+    box-shadow: var(--header-shadow);
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header-brand {
+    font-weight: 800;
+    font-size: clamp(1.2rem, 4vw, 1.75rem) !important;
+    color: white !important;
+    letter-spacing: -0.02em;
+}
+
+.header-text {
+    color: #f8f9fa !important;
+    font-size: clamp(0.9rem, 2.5vw, 1.25rem) !important;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.header-text .badge {
+    font-size: 0.8em;
+    padding: 0.4em 0.7em;
+}
+
+@media (max-width: 400px) {
+    .header-navbar .container {
+        flex-direction: column;
+        gap: 0.25rem;
+        text-align: center;
+    }
+
+    .header-brand {
+        margin-right: 0 !important;
+    }
+}

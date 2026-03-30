@@ -1,0 +1,180 @@
+.tache-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    transition: all 0.2s ease-in-out;
+    overflow: hidden;
+}
+
+.tache-card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    border-color: #ced4da;
+}
+
+.tache-header {
+    display: flex;
+    padding: 1rem 1.25rem;
+    cursor: pointer;
+    background-color: #fcfcfc;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.tache-title-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex-grow: 1;
+}
+
+.tache-title-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tache-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #2b2b2b;
+    margin: 0;
+}
+
+.folder-badge {
+    background-color: #f1f3f5;
+    color: #495057;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.tache-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+.btn-action-tache {
+    background: none;
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.7;
+}
+
+.btn-action-tache:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.btn-action-tache.validate:hover {
+    background-color: #ebfbee;
+}
+
+.btn-action-tache.edit:hover {
+    background-color: #e7f5ff;
+}
+
+.btn-action-tache.delete:hover {
+    background-color: #ffe3e3;
+}
+
+.tache-date {
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.date-overdue {
+    background-color: #c92a2a;
+    color: #fff;
+}
+
+.date-danger {
+    background-color: #ffe3e3;
+    color: #c92a2a;
+}
+
+.date-warning {
+    background-color: #fff3bf;
+    color: #e67700;
+}
+
+.date-info {
+    background-color: #e7f5ff;
+    color: #1864ab;
+}
+
+.date-success {
+    background-color: #ebfbee;
+    color: #2b8a3e;
+}
+
+.tache-toggle-btn {
+    background: none;
+    border: none;
+    color: #adb5bd;
+    font-size: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.tache-toggle-btn.open {
+    transform: rotate(90deg);
+}
+
+.tache-body {
+    padding: 1.25rem;
+    border-top: 1px solid #f0f0f0;
+    background-color: #ffffff;
+    text-align: left;
+}
+
+.tache-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.priorite-tag {
+    font-size: 0.75rem;
+    padding: 0.35rem 0.6rem;
+    font-weight: 700;
+    color: #fff !important;
+    border: none;
+}
+
+.prio-critique {
+    background-color: #c92a2a !important;
+}
+
+.prio-haute {
+    background-color: #e67700 !important;
+}
+
+.prio-moyenne {
+    background-color: #fab005 !important;
+}
+
+.prio-basse {
+    background-color: #228be6 !important;
+}
+
+.prio-tres-basse {
+    background-color: #868e96 !important;
+}
